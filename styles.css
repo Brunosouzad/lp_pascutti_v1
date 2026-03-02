@@ -1,0 +1,558 @@
+/* General Colors and Variables */
+:root {
+    --primary-brown: #795D54;
+    --primary-brown-hover: #634a41;
+    --accent-pink: #dfabbf; /* Approximate from image */
+    --light-pink: #ebd1cd;
+    --text-dark: rgba(0, 0, 0, 0.87);
+    --text-muted: rgba(0, 0, 0, 0.6);
+    --bg-white: #ffffff;
+    --bg-light: #f5f5f5;
+    --bg-beige: #efebe8;
+    --border-color: #d8c9c0;
+    
+    --font-heading: 'Inter', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: var(--bg-white);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--primary-brown);
+}
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.mt-3 { margin-top: 1rem; }
+.mt-4 { margin-top: 1.5rem; }
+.mt-6 { margin-top: 3rem; }
+
+/* Utilities */
+.container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 2.3rem;
+    margin-bottom: 1.5rem;
+}
+
+.section-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    font-weight: 400;
+    margin-bottom: 3rem;
+    line-height: 1.8;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--primary-brown);
+    color: #fff;
+    padding: 18px 36px;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-brown-hover);
+}
+
+/* Section 1: Hero */
+.sec-hero {
+    background-color: var(--bg-beige);
+    position: relative;
+    padding: 60px 0;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero-logo {
+    max-width: 180px;
+    margin-bottom: 40px;
+}
+
+.hero-title {
+    font-size: 3.2rem;
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+}
+
+.hero-desc {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+    line-height: 1.7;
+    max-width: 90%;
+}
+
+.hero-image-col {
+    background-image: url('https://pages.greatpages.com.br/lp.pascuttiotorrino.com.br-funcional/1768241215/imagens/desktop/3451429_1_17658282476940669771ae6.png');
+    background-size: cover;
+    background-position: center left;
+    height: 600px;
+    border-radius: 20px;
+    width: 140%;
+}
+
+
+/* Section 2: Problem */
+.sec-problem {
+    background-color: var(--bg-light);
+    padding: 80px 0;
+}
+
+.problem-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.problem-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+}
+
+.problem-number {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--light-pink);
+    min-width: 40px;
+}
+
+.problem-item p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
+.problem-footer {
+    background-color: #e8e4e1;
+    display: inline-block;
+    padding: 24px 60px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    color: var(--primary-brown);
+}
+
+
+/* Section 3: Solution Grid */
+.sec-solution {
+    background-color: var(--bg-white);
+    padding: 0; /* image fills left */
+}
+
+.solution-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 600px;
+}
+
+.solution-image {
+    background-size: cover;
+    background-position: center top;
+}
+
+.solution-content {
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.solution-list {
+    list-style: none;
+    margin: 24px 0;
+}
+
+.solution-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+.solution-list li::before {
+    content: "•";
+    color: var(--text-dark);
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.2rem;
+}
+
+.location-pin {
+    margin-top: 30px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--primary-brown);
+    font-size: 0.95rem;
+}
+
+.location-pin i {
+    color: var(--light-pink);
+    margin-top: 4px;
+}
+
+
+/* Section 4: Changes */
+.sec-changes {
+    background-color: var(--bg-beige);
+    padding: 80px 0;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.benefit-card {
+    background-color: rgba(255, 255, 255, 0.4);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+}
+
+.benefit-icon {
+    width: 60px;
+    height: 60px;
+    background-color: var(--border-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-brown);
+    font-size: 24px;
+}
+
+.benefit-card p {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+}
+
+
+/* Section 5: Testimonials */
+.sec-testimonials {
+    background-color: var(--bg-light);
+    padding: 80px 0;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.testimonial-card {
+    background-color: var(--bg-white);
+    border-radius: 12px;
+    padding: 40px 30px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.quote-icon {
+    position: absolute;
+    top: -20px;
+    left: 30px;
+    color: var(--primary-brown);
+    font-size: 3rem;
+}
+
+.testimonial-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.testimonial-header h4 {
+    color: var(--text-dark);
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+}
+
+.stars {
+    color: #cda87a;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.testimonial-card p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+
+/* Section 6: Vertical FAQ */
+.sec-vertical-faq {
+    background-color: var(--bg-light);
+    padding: 40px 0 80px 0;
+}
+
+.doubts-list {
+    max-width: 800px;
+    margin: 50px auto 0;
+}
+
+.doubt-item {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.doubt-icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--light-pink);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.doubt-content h4 {
+    color: var(--text-dark);
+    font-family: var(--font-body);
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.doubt-content p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+
+/* Section 7: Hospital */
+.sec-hospital {
+    background-color: var(--bg-beige);
+}
+
+.hospital-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.hospital-image {
+    background-size: cover;
+    background-position: center;
+    /* Use realistic placeholder image mimicking a hospital */
+    background-image: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');
+    min-height: 500px;
+    border-radius: 0 40px 40px 0;
+}
+
+.hospital-content {
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.custom-divider {
+    height: 2px;
+    width: 150px;
+    background-color: var(--primary-brown);
+}
+
+
+/* Section 8: Accordion FAQ */
+.sec-accordion {
+    background-color: var(--bg-light);
+    padding: 100px 0;
+}
+
+.faq-accordion {
+    max-width: 800px;
+    margin: 50px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-item {
+    background-color: var(--primary-brown);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.faq-item summary {
+    padding: 20px 24px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "\f0d7"; /* FontAwesome caret-down */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+
+.faq-item[open] summary::after {
+    content: "\f0d8"; /* Caret-up */
+}
+
+.faq-answer {
+    background-color: var(--bg-white);
+    padding: 20px 24px;
+    border: 1px solid var(--border-color);
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+    color: var(--text-muted);
+}
+
+
+/* Section 9: Final CTA */
+.sec-final-cta {
+    background-color: var(--bg-beige);
+}
+
+.final-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1140px;
+    margin: 0 auto;
+    background-color: var(--bg-beige);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.final-image {
+    background-size: cover;
+    background-position: center;
+    background-image: url('https://images.unsplash.com/photo-1544281679-4ebce815fcb1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'); /* Approximate close up breathing image */
+    min-height: 500px;
+    border-radius: 40px 0 0 40px;
+}
+
+.final-content {
+    padding: 80px;
+    background-color: var(--bg-beige);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.final-content p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+}
+
+
+/* Footer */
+.sec-footer {
+    background-color: var(--bg-light);
+    padding: 40px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-logo {
+    max-width: 140px;
+    margin-bottom: 20px;
+}
+
+.copyright {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+
+/* Responsive */
+@media (max-width: 992px) {
+    .hero-grid, .solution-grid, .hospital-grid, .final-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-image-col {
+        height: 400px;
+        width: 100%;
+    }
+    
+    .hospital-image, .final-image {
+        min-height: 300px;
+        border-radius: 0;
+    }
+    
+    .solution-content, .hospital-content, .final-content {
+        padding: 40px 20px;
+    }
+
+    .problem-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .benefits-grid, .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
